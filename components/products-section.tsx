@@ -6,12 +6,12 @@ import { Truck, Clock } from "lucide-react"
 const products = [
   {
     name: "Shoulder",
-    description: "Perfect Shoulder pieces for delicious curry, salan and Bbq. Fresh daily cuts for authentic taste.",
+    description: "Perfect Shoulder pieces for delicious  Bbq and other dishes. Fresh daily cuts for authentic taste.",
     image: "/images/shoulder.jpeg",
   },
   {
     name: "Chest",
-    description: "Premium Chest cubes ideal for kebabs, and karahi. Tender and flavorful.",
+    description: "Premium Chest cubes ideal for  karahi and other dishes. Tender and flavorful.",
     image: "/images/chest.jpeg",
   },
   {

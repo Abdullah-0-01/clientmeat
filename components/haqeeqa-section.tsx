@@ -35,7 +35,7 @@ export function HaqeeqaSection() {
           </div>
 
           <h2 className="font-serif text-3xl md:text-5xl font-bold mb-4">
-            Aqiqah Special
+          Full Bakra For Aqiqah Available
           </h2>
 
           <h3 className="font-serif text-2xl md:text-3xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-amber-500 via-yellow-400 to-amber-500 mb-6">
@@ -68,7 +68,7 @@ export function HaqeeqaSection() {
         </div>
 
         {/* PRODUCTS — CENTERED */}
-        <div className="grid grid-cols-1 place-items-center">
+        {/* <div className="grid grid-cols-1 place-items-center">
           {haqeeqaProducts.map((product, index) => (
             <div
               key={product.name}
@@ -81,7 +81,7 @@ export function HaqeeqaSection() {
               <ProductCard {...product} />
             </div>
           ))}
-        </div>
+        </div> */}
       </div>
     </section>
   )

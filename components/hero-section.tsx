@@ -56,8 +56,8 @@ export function HeroSection() {
         </div>
         
         <div className="animate-fade-in-up opacity-0" style={{ animationDelay: "0.7s", animationFillMode: "forwards" }}>
-          <p className="text-lg md:text-xl text-muted-foreground mb-8 max-w-2xl mx-auto leading-relaxed text-pretty">
-            Rozana taaza mutton, haqeeqa ka mutton aur bakra available
+          <p className="text-xl md:text-xl text-muted-foreground mb-8 max-w-2xl mx-auto leading-relaxed text-pretty">
+            Daily Fresh Meat Available
           </p>
         </div>
         
@@ -86,7 +86,7 @@ export function HeroSection() {
             <span className="text-sm text-foreground">All Over Karachi</span>
           </div>
           <div className="flex items-center gap-2 bg-primary/20 border border-primary/30 rounded-full px-4 py-2">
-            <span className="text-sm text-primary font-medium">Closed: Tue & Thu</span>
+            <span className="text-sm text-primary font-medium">Closed: Tue & Wed</span>
           </div>
         </div>
         <p className="animate-fade-in-up opacity-0 mt-3 text-xs text-muted-foreground" style={{ animationDelay: "1.3s", animationFillMode: "forwards" }}>

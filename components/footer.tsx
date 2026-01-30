@@ -29,7 +29,7 @@ export function Footer() {
               </p>
               <div className="flex items-center justify-center gap-2 text-primary">
                 <Calendar className="w-4 h-4" />
-                <span className="font-medium">Tuesday & Thursday - CLOSED</span>
+                <span className="font-medium">Tuesday & Wednesday - CLOSED</span>
               </div>
             </div>
           </div>
@@ -68,7 +68,7 @@ export function Footer() {
           <p className="text-foreground">
             <span className="font-semibold text-primary">Note:</span> Shop band rehti hai
             <span className="font-bold text-primary"> Tuesday </span> aur
-            <span className="font-bold text-primary"> Thursday </span> ko.
+            <span className="font-bold text-primary"> Wednesday </span> ko.
           </p>
         </div>
 
