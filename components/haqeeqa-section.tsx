@@ -39,16 +39,10 @@ export function HaqeeqaSection() {
           </h2>
 
           <h3 className="font-serif text-2xl md:text-3xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-amber-500 via-yellow-400 to-amber-500 mb-6">
-            Mutton & Full Bakra
+            Full Bakra
           </h3>
 
-          <p className="text-muted-foreground text-lg max-w-3xl mx-auto leading-relaxed mb-8">
-            <span className="text-foreground font-semibold">
-              Aqiqah ka mutton aur Full Bakra dono available hain.
-            </span>
-            <br />
-            Premium quality with complete authenticity and trust.
-          </p>
+      
 
           {/* Trust Badges */}
           <div className="flex flex-wrap justify-center gap-6">
